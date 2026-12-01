@@ -1,0 +1,21 @@
+{
+  "name": "lit-secure-quote-card",
+  "version": "1.0.0",
+  "description": "Accessible, security-hardened Lit Web Component showcase with Open-WC unit tests and Playwright E2E regression tests.",
+  "type": "module",
+  "scripts": {
+    "start": "web-dev-server --node-resolve --open --watch",
+    "test": "web-test-runner \"test/unit/**/*.test.js\" --node-resolve --playwright --browsers chromium",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@open-wc/testing": "^4.0.0",
+    "@playwright/test": "^1.49.0",
+    "@web/dev-server": "^0.4.6",
+    "@web/test-runner": "^0.18.0",
+    "@web/test-runner-playwright": "^0.11.0"
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessible Lit Quote Card Demo</title>
+    <style>
+      body {
+        margin: 2rem;
+        background: #f4f6f9;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Insurance Coverage Plans</h1>
+      <div class="grid">
+        <quote-summary-card
+          plan-name="Essential Shield"
+          monthly-premium="29.50"
+          deductible="250"
+          currency="EUR"
+        ></quote-summary-card>
+
+        <quote-summary-card
+          plan-name="Plus Protection"
+          monthly-premium="49.00"
+          deductible="100"
+          currency="EUR"
+        ></quote-summary-card>
+      </div>
+    </main>
+
+    <script type="module" src="./src/components/quote-summary-card.js"></script>
+  </body>
+</html>
